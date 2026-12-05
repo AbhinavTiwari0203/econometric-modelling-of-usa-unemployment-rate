@@ -1,0 +1,3 @@
+specification,n,phi1,phi2,in_sample_RMSE_pp
+Re-estimated zero-intercept quarterly AR2,210,1.639557894904464,-0.6722218446916195,0.2407665331862087
+Fixed reference coefficients from supplied image,210,1.65,-0.68,0.2408256994511291

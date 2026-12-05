@@ -1,0 +1,14 @@
+Item,Detail
+Paper,Econometric Modeling of the U.S. Unemployment Rate: From Classical Autoregressive Models to Exogenous and Machine-Learning Approaches
+Run mode,RESEARCH
+Run ID,8cbfa4b1e207
+Actual core endpoint,2026-07-01
+Data design,Current-vintage pseudo-out-of-sample; approximate availability lags; not real-time-vintage.
+Targets,"Missing official targets are never interpolated. Forecast errors are actual minus forecast, in percentage points."
+Matching,All models share scored target months within experiment/horizon; common-horizon and inference-block rows are separately flagged.
+October 2025,No official CPS unemployment observation. See BLS source in notebook. Calendar gaps are retained.
+Gap models,NROU is a revised quarterly estimate. Gap_AR2 freezes its future path at the origin value.
+Inference,DM/CW use the longest contiguous common target block. Positive statistics favor the candidate; Holm adjustments cover each experiment/test family.
+Formulas,"Transformations, errors and summary scores contain formulas and initial numeric caches. Recalculate in Excel after edits."
+Algorithms,"Coefficient and test estimates are imported from Python; consult the notebook, CSVs and configuration for their derivation."
+Interpretation,Predictive comparisons only. No causal effects or presumption of ML superiority.

@@ -1,0 +1,14 @@
+series,description,source,frequency,units,role,url
+UNRATE,Unemployment rate,BLS via FRED-MD,monthly,"Percent, SA",target,https://www.stlouisfed.org/research/economists/mccracken/fred-databases
+PAYEMS,Total nonfarm payroll employment,BLS via FRED-MD,monthly,"Thousands of persons, SA",core,https://www.stlouisfed.org/research/economists/mccracken/fred-databases
+IC4WSA,Initial claims (FRED-MD CLAIMSx; compatibility column name),ETA via FRED-MD,monthly,"Persons, monthly FRED-MD series",core,https://www.stlouisfed.org/research/economists/mccracken/fred-databases
+CLF16OV,Civilian labor force,BLS via FRED-MD,monthly,"Thousands of persons, SA",core,https://www.stlouisfed.org/research/economists/mccracken/fred-databases
+INDPRO,Industrial production,Federal Reserve Board via FRED-MD,monthly,"Index, SA",core,https://www.stlouisfed.org/research/economists/mccracken/fred-databases
+AWHMAN,Manufacturing weekly hours: production/nonsupervisory employees,BLS via FRED-MD,monthly,"Hours, SA",core,https://www.stlouisfed.org/research/economists/mccracken/fred-databases
+GS10,10-year Treasury constant maturity yield,Federal Reserve Board via FRED-MD,monthly,Percent,core,https://www.stlouisfed.org/research/economists/mccracken/fred-databases
+TB3MS,3-month Treasury bill rate,Federal Reserve Board via FRED-MD,monthly,Percent,core,https://www.stlouisfed.org/research/economists/mccracken/fred-databases
+CPIAUCSL,"Consumer price index, all items",BLS via FRED-MD,monthly,"Index, SA",core,https://www.stlouisfed.org/research/economists/mccracken/fred-databases
+NROU,Noncyclical unemployment rate,Congressional Budget Office via FRED,quarterly,Percent,gap,https://fred.stlouisfed.org/series/NROU
+USRECM,NBER recession chronology,NBER chronology encoded monthly,monthly,0/1,ex-post only,https://www.nber.org/research/business-cycle-dating
+CIVPART,Labor force participation rate,U.S. Bureau of Labor Statistics CPS,monthly,"Percent, SA",core,https://data.bls.gov/timeseries/LNS11300000
+JTSJOR,"Job openings rate, total nonfarm",Not used in bulk core version,monthly,"Percent, SA",optional excluded,https://fred.stlouisfed.org/series/JTSJOR

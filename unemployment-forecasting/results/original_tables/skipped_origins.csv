@@ -1,0 +1,15 @@
+experiment,origin,horizon,reason
+core,2025-10-01,1,"missing origin features: u0, du0, g0"
+core,2025-11-01,1,"missing origin features: du0, g1, log_claims_per1000_L0, participation_change_L0, inflation_log_yoy_L0"
+core,2025-12-01,1,"missing origin features: log_claims_per1000_L1, participation_change_L0, participation_change_L1, inflation_log_yoy_L1"
+core,2026-01-01,1,"missing origin features: log_claims_per1000_L2, participation_change_L1, participation_change_L2, inflation_log_yoy_L2"
+core,2026-02-01,1,missing origin features: participation_change_L2
+core,2025-10-01,3,"missing origin features: u0, du0, g0"
+core,2025-11-01,3,"missing origin features: du0, g1, log_claims_per1000_L0, participation_change_L0, inflation_log_yoy_L0"
+core,2025-12-01,3,"missing origin features: log_claims_per1000_L1, participation_change_L0, participation_change_L1, inflation_log_yoy_L1"
+core,2026-01-01,3,"missing origin features: log_claims_per1000_L2, participation_change_L1, participation_change_L2, inflation_log_yoy_L2"
+core,2026-02-01,3,missing origin features: participation_change_L2
+core,2025-10-01,6,"missing origin features: u0, du0, g0"
+core,2025-11-01,6,"missing origin features: du0, g1, log_claims_per1000_L0, participation_change_L0, inflation_log_yoy_L0"
+core,2025-12-01,6,"missing origin features: log_claims_per1000_L1, participation_change_L0, participation_change_L1, inflation_log_yoy_L1"
+core,2026-01-01,6,"missing origin features: log_claims_per1000_L2, participation_change_L1, participation_change_L2, inflation_log_yoy_L2"

@@ -1,0 +1,5 @@
+series,retrieved_utc,route,source_url,sha256
+FRED-MD core panel,2026-09-29T12:33:23.110583+00:00,fred_md,manual_colab_upload,412b5451f32321b597c86b95603f5815ae0bd6e44eb7388e4c415156434ac0a4
+CIVPART,2026-09-29T12:33:23.110608+00:00,BLS_API_v1,https://api.bls.gov/publicAPI/v1/timeseries/data/,d13761d217f2038073daf1db6bbf0fa3e13dcbcf7352cc4e95473e8a30bd9aad
+NROU,2026-09-29T12:33:23.110613+00:00,embedded official CBO/FRED snapshot,https://fred.stlouisfed.org/series/NROU,aaeb1d91bbad979a3b0aea9a64bf18cd57e91b7783ff8dec1368791d94a78185
+USRECM,2026-09-29T12:33:23.110656+00:00,encoded NBER chronology,https://www.nber.org/research/business-cycle-dating,not_applicable

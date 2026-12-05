@@ -1,0 +1,9 @@
+check,status
+"Claims: persons divided by labor force in thousands gives claims per 1,000 participants",PASS
+Forecast horizon is measured in calendar months,PASS
+Ex-post recession labels are excluded from predictors,PASS
+Changing later observations cannot change earlier feature values,PASS
+All horizons use cumulative changes and only matured outer/inner training labels,PASS
+Missing months are preserved when lags and changes are constructed,PASS
+AR(2) levels and change-target parameterizations are algebraically equivalent,PASS
+HAC variance matches statsmodels; identical forecasts do not create false significance,PASS

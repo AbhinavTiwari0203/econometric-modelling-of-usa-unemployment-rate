@@ -1,0 +1,25 @@
+variable,n,start,end,ADF_stat,ADF_p,ADF_lags,KPSS_stat,KPSS_p,KPSS_lags,note
+unrate,396,1967-01-01,1999-12-01,-2.511652400877038,0.1126648509043052,4,0.5247134539911525,0.0361005734254161,11,
+du,396,1967-01-01,1999-12-01,-5.852211419328313,3.567439224035799e-07,3,0.2193792644325312,0.1,9,"The test statistic is outside of the range of p-values available in the
+look-up table. The actual p-value is greater than the p-value returned.
+"
+gap,396,1967-01-01,1999-12-01,-2.823803335629402,0.05495325221261088,4,0.6145729379639817,0.02131155109418348,11,
+payroll_growth,396,1967-01-01,1999-12-01,-4.502531732223229,0.0001945789550205165,3,0.05083313724007819,0.1,11,"The test statistic is outside of the range of p-values available in the
+look-up table. The actual p-value is greater than the p-value returned.
+"
+log_claims_per1000,396,1967-01-01,1999-12-01,-1.983695053927037,0.2937676901383772,1,1.0026281954169,0.01,11,"The test statistic is outside of the range of p-values available in the
+look-up table. The actual p-value is smaller than the p-value returned.
+"
+ip_growth,396,1967-01-01,1999-12-01,-7.677049799926751,1.538891172807407e-11,2,0.1161711137518562,0.1,9,"The test statistic is outside of the range of p-values available in the
+look-up table. The actual p-value is greater than the p-value returned.
+"
+hours_change,396,1967-01-01,1999-12-01,-19.38358996904706,0.0,1,0.06159871603090173,0.1,8,"The test statistic is outside of the range of p-values available in the
+look-up table. The actual p-value is greater than the p-value returned.
+"
+participation_change,396,1967-01-01,1999-12-01,-12.20813840210663,1.18057949206549e-22,4,0.1860068429835664,0.1,7,"The test statistic is outside of the range of p-values available in the
+look-up table. The actual p-value is greater than the p-value returned.
+"
+term_spread,396,1967-01-01,1999-12-01,-2.847073584302044,0.05185787550474633,12,0.4486251198662294,0.05619606902317698,11,
+inflation_log_yoy,396,1967-01-01,1999-12-01,-1.979949460791688,0.2954331633711762,12,1.050101679388632,0.01,11,"The test statistic is outside of the range of p-values available in the
+look-up table. The actual p-value is smaller than the p-value returned.
+"
